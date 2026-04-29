@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="grad0" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#be185d;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="15" stdDeviation="20" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <rect width="600" height="800" fill="url(#grad0)"/>
+  <rect x="40" y="40" width="520" height="720" fill="#ffffff" fill-opacity="0.12" rx="40" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" />
+  
+  <text x="300" y="320" font-family="sans-serif" font-size="140" text-anchor="middle" dominant-baseline="middle" filter="url(#shadow)">🎨</text>
+  
+  <text x="300" y="480" font-family="sans-serif" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle" transform="translate(0, 0)">
+    <tspan x="300" dy="0">Colouring Section</tspan>
+    
+  </text>
+  
+  <rect x="250" y="620" width="100" height="8" fill="#ffffff" fill-opacity="0.3" rx="4" />
+</svg>
